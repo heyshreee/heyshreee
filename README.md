@@ -59,7 +59,7 @@
 
 | Project | What it is |
 |:---|:---|
-| **Argus-Header** | Python based header analyses argus-header v0.7.0 |
+| **Argus-Header** | Python based header analyses argus-header v0.8.0 [https://argus-header.vercel.app/](https://argus-header.vercel.app/)|
 | **WebPulse Analytics** | Multi-tenant, real-time SaaS analytics platform (React + Node/Express + Supabase + Socket.io) [https://webpulseanalytics.tech/](https://webpulseanalytics.tech/)  |
 | **WADPS** | Web Attack Detection and Prevention System — live at [wadps.vercel.app](https://wadps.vercel.app) |
 | **The Hacker's Choice** | A hacking-themed game built in Godot/GDScript |
