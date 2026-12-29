@@ -55,6 +55,24 @@
   <img src="https://img.shields.io/badge/Vercel-312E81?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
 </p>
 
+## 🤖 AI Era Stack (Exploring)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MCP-4C1D95?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP"/>
+  <img src="https://img.shields.io/badge/LangGraph-5B21B6?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/Pydantic_AI-6D28D9?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic AI"/>
+  <img src="https://img.shields.io/badge/Ollama-312E81?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-4C1D95?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/pgvector-5B21B6?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector"/>
+  <img src="https://img.shields.io/badge/Langfuse-6D28D9?style=flat-square" alt="Langfuse"/>
+</p>
+
+- 🧠 **Agents:** LangGraph, Pydantic AI
+- 🔌 **Tool integration:** Model Context Protocol (MCP)
+- 📚 **RAG:** pgvector, hybrid search
+- 💻 **Local models:** Ollama, Hugging Face
+- 🛡️ **AI security:** prompt injection testing, agent permissions, sandboxing
+
 ## 🚀 Featured Projects
 
 | Project | What it is |
