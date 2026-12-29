@@ -5,8 +5,9 @@
 </a>
 
 <a href="https://heyshree.site/">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:4c1d95,50:6d28d9,100:1e1b4b&section=header&text=SRIRAM&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Full%20Stack%20%7C%20Game%20Dev&descAlignY=62&descSize=18" width="100%" alt="Sriram profile header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:4c1d95,50:6d28d9,100:1e1b4b&section=header&text=SRIRAM&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Open%20Source%20%7C%20Full%20Stack%20%7C%20Game%20Dev&descAlignY=62&descSize=18" width="100%" alt="Sriram profile header"/>
 </a>
+
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=820&lines=Cybersecurity+Student+%7C+Ethical+Hacker+in+Training;Bug+Bounty+%40+Cyfotok+Infosec+LLP;Building+PassAudit%2C+WebPulse+Analytics+%26+WADPS;Also+building+a+hacking-themed+Godot+game" alt="Typing introduction"/>
 
