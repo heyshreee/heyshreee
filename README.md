@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/heyshreee/heyshreee/blob/main/dayum.gif">
+<a href="https://heyshree.site">
   <img src="https://github.com/heyshreee/heyshreee/blob/main/dayum.gif" alt="PersonPixelated GIF" style="width:auto; height:auto"/>
 </a>
 
